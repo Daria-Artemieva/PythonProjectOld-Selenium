@@ -1,0 +1,7 @@
+.idea/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+python_my_project/logs/
+python_my_project/screen/screenshot *.png

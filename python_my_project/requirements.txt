@@ -1,0 +1,4 @@
+allure-pytest
+Faker
+pytest
+selenium>=4.6
